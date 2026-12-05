@@ -2,7 +2,7 @@
 
 An offline, evidence-tracked Forgotten Languages research pilot. The larger architecture is proposed in [PLAN_REVIEW.md](PLAN_REVIEW.md).
 
-**Latest completed step: experiment 106.** This public repository contains code,
+**Latest completed step: experiment 107.** This public repository contains code,
 protocols, tests and reports. Downloaded documents, review packets and generated
 research archives remain local. See [publication scope and verification](PUBLICATION.md)
 for what a public clone can reproduce. Run `uv run python scripts/test_public_snapshot.py`
@@ -14,7 +14,12 @@ The [progress review after E91](reports/progress_review_after_e91.md) assesses
 scientific progress and recommends bundling format development and complete
 corpus accounting into one bounded milestone before further modeling.
 
-Current boundary: [experiment 106](reports/000106_interpretation.md) compares
+Current boundary: [experiment 107](reports/000107_interpretation.md) finds
+small-edit spans for 13 of the 18 candidate 04 exact-match misses within their
+neighboring exact anchors. Five exceed the diagnostic cutoff. E106's exact
+localization remains below threshold for replication.
+
+Previous boundary: [experiment 106](reports/000106_interpretation.md) compares
 all 30 proposed English blocks to the saved Hall chapter after provenance intake.
 Eight match after whitespace collapse and 12 have unique disjoint token matches
 in order. The registered 24-unique and 22-disjoint requirements were missed.

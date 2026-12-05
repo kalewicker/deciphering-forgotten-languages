@@ -1,0 +1,14 @@
+{
+  "sealed_at_utc": "2026-12-05T19:55:04.041798+00:00",
+  "deliverable_hashes": {
+    "experiments/yid_gap_diagnostic_v107.json": "ab93f7d62e95fa4683533b57d3527955a294fc7477d7b234fd0c8c921a25fe74",
+    "experiments/yid_gap_diagnostic_v107.md": "bfce3c74d98e3e7fcb725a50635eec7d78e1c417972426d08669c141edd9b7f6",
+    "reports/000107_interpretation.md": "ad5160440b252fc091402bfc8034751aa18883265c5d2447f8ce948c124b153d",
+    "reports/000107_verification.json": "b93980a2de373fefc57c55cb2b001acb3b22cf4fbac5303e7b32bc624634041f",
+    "runs/000107_yid_gap_diagnostic/diagnostic.json": "ffede4980b9a2b3129cb4403882d5ccfd2677f310b0ba767a9f04de3a4c248d3",
+    "runs/000107_yid_gap_diagnostic/manifest.json": "98fe25cd0b9192bb61d32bb84476208b3781a63bb02c4da322599be1f3b8e6d1",
+    "runs/000107_yid_gap_diagnostic/report.json": "6937f9a5bb2b812b74dd157a4684bd18745e8d7bbddf26047b05a7f225e0e194",
+    "scripts/verify_yid_gap_diagnostic_v107.py": "23aa623c65ea867e1877c00e55072c4871f741c02c8ffe9e483e6e61ad72f4e6",
+    "scripts/yid_gap_diagnostic_v107.py": "537821a6ae1f44e0fc8c990614b24782bf85bdb49ac23ef3e147289d9b921be1"
+  }
+}

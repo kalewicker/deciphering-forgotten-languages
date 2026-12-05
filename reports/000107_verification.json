@@ -1,0 +1,15 @@
+{
+  "verified": true,
+  "panel_rows": 30,
+  "original_misses": 18,
+  "positive_controls": 12,
+  "whole_source_small_edit_misses": 13,
+  "anchor_gap_small_edit_misses": 13,
+  "empty_anchor_gaps": 0,
+  "whole_source_tied_best_endings": 1,
+  "anchor_gap_tied_best_endings": 1,
+  "pairing_runs": 0,
+  "network_requests": 0,
+  "replication_panels_admitted": 0,
+  "e106_artifacts_verified_against_archive": 11
+}
