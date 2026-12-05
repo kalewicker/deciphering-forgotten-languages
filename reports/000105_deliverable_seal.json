@@ -1,0 +1,13 @@
+{
+  "sealed_at_utc": "2026-12-05T09:25:33.452438+00:00",
+  "deliverable_hashes": {
+    "data/v105/intent.json": "43fac59560b5a0ce844ad5df8524d2335d51a8ed6c86b5d2a255027e1cb64fd0",
+    "data/v105/provider_response.json": "01a56bb28ef719bad96c88e7c028900589bfa18cd3f65fc1a003fc071cb2628f",
+    "experiments/sacred_texts_route_v105.json": "78446da603847830d47da026ec225054b545114d3a581df5e95a91d2fe04e856",
+    "experiments/sacred_texts_route_v105.md": "abc11e33308563d3c428fb1f7d01a67eff4514101a022aa1dc61807a9ce4ed6c",
+    "reports/000105_interpretation.md": "c8c1c24d123bb0db89d7286f423ab9deacc57d6b577c3689df883e35dd2d640c",
+    "reports/000105_verification.json": "59e597c66db527acbc79eab8fa4b929b6b77fa8e7e568e1a295d677f032984a4",
+    "runs/000105_sacred_texts_route/report.json": "0e5ed3406598447816ecb34122cbf1afe543a3df1ea0beceb60f3bf54849bbf1",
+    "scripts/verify_sacred_texts_route_v105.py": "65ee7566b688914945df0eefff8a7d46a1bb621c544f3866dd8c4a336173f28e"
+  }
+}
