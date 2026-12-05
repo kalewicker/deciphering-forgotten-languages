@@ -1,0 +1,35 @@
+{
+  "verified": true,
+  "verified_near_spans": 513,
+  "fixed_exact_anchors": 12,
+  "original_misses": 18,
+  "eligible_misses_individually": 13,
+  "gaps": 6,
+  "pairing_runs": 0,
+  "replication_panels_admitted": 0,
+  "views": {
+    "within_cutoff": {
+      "jointly_assigned_misses": 13,
+      "total_with_exact_anchors": 25,
+      "unassigned_miss_ordinals": [
+        6,
+        16,
+        19,
+        27,
+        29
+      ]
+    },
+    "at_individual_minimum": {
+      "jointly_assigned_misses": 13,
+      "total_with_exact_anchors": 25,
+      "unassigned_miss_ordinals": [
+        6,
+        16,
+        19,
+        27,
+        29
+      ]
+    }
+  },
+  "e107_artifacts_verified_against_archive": 9
+}

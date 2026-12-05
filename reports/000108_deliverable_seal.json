@@ -1,0 +1,14 @@
+{
+  "sealed_at_utc": "2026-12-05T20:12:52.946055+00:00",
+  "deliverable_hashes": {
+    "experiments/yid_joint_alignment_v108.json": "566e11aaa814cf5ecdad5798197782262181c83a4af354c21be81ea3f377edf0",
+    "experiments/yid_joint_alignment_v108.md": "b6b18a8d57eee5b4fc9fcffc874484bfe377a42743fba183a52fdab5555617d8",
+    "reports/000108_interpretation.md": "774a466824c3dfc74f637087d19912f8b6509217cd5c40fdab81b09c783603d8",
+    "reports/000108_verification.json": "98100f99e936222e2907e78583b9b5fa816103fe310c3e4edbcaaa8ce3074aa3",
+    "runs/000108_yid_joint_alignment/ledger.json": "378463e40814cc9da366ed15f5bced34642ad8237ca8dda5ffaba28f64dff49e",
+    "runs/000108_yid_joint_alignment/manifest.json": "55aacd44591b066c05510bc590689d5e313e3c90c3c5c30e28c5f6573da2e87c",
+    "runs/000108_yid_joint_alignment/report.json": "9f0deb6301fbeb7f28e70cf8e9cedb9abb07bd9633ef27719aba6f9f100d3c55",
+    "scripts/verify_yid_joint_alignment_v108.py": "e2db93182408ea7608f095bb4fb50d730e99dd521a3a73d251f59c57a60f8ce8",
+    "scripts/yid_joint_alignment_v108.py": "fb406e6cfb7118e6d9eeef78e4c9e1ae98f6e3ca02543ad43fc685bd5abd3e1d"
+  }
+}

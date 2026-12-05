@@ -2,7 +2,7 @@
 
 An offline, evidence-tracked Forgotten Languages research pilot. The larger architecture is proposed in [PLAN_REVIEW.md](PLAN_REVIEW.md).
 
-**Latest completed step: experiment 107.** This public repository contains code,
+**Latest completed step: experiment 108.** This public repository contains code,
 protocols, tests and reports. Downloaded documents, review packets and generated
 research archives remain local. See [publication scope and verification](PUBLICATION.md)
 for what a public clone can reproduce. Run `uv run python scripts/test_public_snapshot.py`
@@ -14,7 +14,12 @@ The [progress review after E91](reports/progress_review_after_e91.md) assesses
 scientific progress and recommends bundling format development and complete
 corpus accounting into one bounded milestone before further modeling.
 
-Current boundary: [experiment 107](reports/000107_interpretation.md) finds
+Current boundary: [experiment 108](reports/000108_interpretation.md) places all
+13 near matches in source order without overlap around candidate 04's 12 fixed
+exact anchors. The approximate alignment covers 25/30 blocks. The E106 exact
+criterion still governs replication eligibility.
+
+Previous boundary: [experiment 107](reports/000107_interpretation.md) finds
 small-edit spans for 13 of the 18 candidate 04 exact-match misses within their
 neighboring exact anchors. Five exceed the diagnostic cutoff. E106's exact
 localization remains below threshold for replication.
