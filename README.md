@@ -2,7 +2,7 @@
 
 An offline, evidence-tracked Forgotten Languages research pilot. The larger architecture is proposed in [PLAN_REVIEW.md](PLAN_REVIEW.md).
 
-**Latest completed step: experiment 105.** This public repository contains code,
+**Latest completed step: experiment 106.** This public repository contains code,
 protocols, tests and reports. Downloaded documents, review packets and generated
 research archives remain local. See [publication scope and verification](PUBLICATION.md)
 for what a public clone can reproduce. Run `uv run python scripts/test_public_snapshot.py`
@@ -14,7 +14,13 @@ The [progress review after E91](reports/progress_review_after_e91.md) assesses
 scientific progress and recommends bundling format development and complete
 corpus accounting into one bounded milestone before further modeling.
 
-Current boundary: [experiment 105](reports/000105_interpretation.md) confirms
+Current boundary: [experiment 106](reports/000106_interpretation.md) compares
+all 30 proposed English blocks to the saved Hall chapter after provenance intake.
+Eight match after whitespace collapse and 12 have unique disjoint token matches
+in order. The registered 24-unique and 22-disjoint requirements were missed.
+Candidate 04 has no admitted replication panel.
+
+Previous boundary: [experiment 105](reports/000105_interpretation.md) confirms
 that the web provider resolves the legacy Sacred Texts locator to the exact
 chapter path in the E104 save. This supplies the route evidence for a fresh
 intake of the preserved HTML. The 30-block comparison remains pending.

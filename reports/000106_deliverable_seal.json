@@ -1,0 +1,16 @@
+{
+  "sealed_at_utc": "2026-12-05T09:28:23.058358+00:00",
+  "deliverable_hashes": {
+    "data/v106/extracted.txt": "48b81b91559125c826dac947e32aa425ab5bcd026dcc009866034a8033eabaa0",
+    "experiments/yid_localization_v106.json": "3776827856a7609f1ce0ce0305326af00bd383bf0e1cfc88aaefea343050ece5",
+    "experiments/yid_localization_v106.md": "9cd8e944c098044b93d05049e55fe6dce4d17b1368376c004b162d5cc2af5394",
+    "reports/000106_interpretation.md": "c52e8b143a10d483ab602c02e7dfcebb852e2a9670782f6deba919d102538122",
+    "reports/000106_verification.json": "c72a21ab2ad4832bf083b726743b8f60c6d0f2285344c77cc7ea6f3084e53e82",
+    "runs/000106_yid_localization/intake.json": "44856087cf12f45cce85772917852ce4f69478156a24ae9938cebaba8572e03c",
+    "runs/000106_yid_localization/matches.json": "e95328dc97678d13ca91ef9b6248de15e0a1768f98e90304446e2cbe499fc0b2",
+    "runs/000106_yid_localization/report.json": "5dc5fb43f31c27f849b74cff2c11db6ee6b9846333510b1d4f8c9fb1fb9dc52a",
+    "runs/000106_yid_localization/scope.json": "fe6c33eb3d45b92b94a40919fe3433d0cee83b6093cfaacb52d67ed8105757b3",
+    "scripts/verify_yid_localization_v106.py": "3cff915385d98ed87495c006b697d8d24bdb3b0068b52ea77f3b55b357afed8f",
+    "scripts/yid_localization_v106.py": "eba522f18c046d09ccd968f78def46f7e89b610517e9900bc9077ecac8699d7d"
+  }
+}

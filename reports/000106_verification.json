@@ -1,0 +1,15 @@
+{
+  "verified": true,
+  "queries": 30,
+  "whitespace_matched": 8,
+  "whitespace_unique": 8,
+  "token_unique": 12,
+  "token_multiple": 0,
+  "token_unscored": 0,
+  "token_missing": 18,
+  "max_nonoverlapping_unique": 12,
+  "feasibility_met": false,
+  "adjacent_unique_backtracks": 0,
+  "overlapping_unique_pairs": 0,
+  "e105_artifacts_verified_against_archive": 8
+}
